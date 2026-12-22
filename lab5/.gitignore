@@ -1,0 +1,4 @@
+mandelbrot.exe
+mandelbrot-serial.ppm
+mandelbrot-thread.ppm
+obj/

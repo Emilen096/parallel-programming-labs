@@ -1,0 +1,7 @@
+matrix_multiply_cuda.exe
+data/matrix_*.txt
+data/result_*.txt
+data/result_*.txt.info.txt
+*.obj
+*.cubin
+*.ptx

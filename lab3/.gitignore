@@ -1,0 +1,6 @@
+matrix_multiply_mpi
+matrix_multiply_seq
+data/matrix_*.txt
+data/result_*.txt
+data/result_*.txt.info.txt
+*.out

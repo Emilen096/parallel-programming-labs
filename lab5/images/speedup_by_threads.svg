@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="520" viewBox="0 0 850 520">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;font-size:13px;fill:#222}.grid{stroke:#ddd}.axis{stroke:#333;stroke-width:1.5}.point{stroke:white;stroke-width:1}</style>
+<text x="425" y="22" text-anchor="middle" font-size="17">Mandelbrot speedup by threads</text>
+<line class="grid" x1="85" y1="435.0" x2="815" y2="435.0"/>
+<text x="73" y="439.0" text-anchor="end">0</text>
+<line class="grid" x1="85" y1="356.0" x2="815" y2="356.0"/>
+<text x="73" y="360.0" text-anchor="end">1.4</text>
+<line class="grid" x1="85" y1="277.0" x2="815" y2="277.0"/>
+<text x="73" y="281.0" text-anchor="end">2.8</text>
+<line class="grid" x1="85" y1="198.0" x2="815" y2="198.0"/>
+<text x="73" y="202.0" text-anchor="end">4.2</text>
+<line class="grid" x1="85" y1="119.0" x2="815" y2="119.0"/>
+<text x="73" y="123.0" text-anchor="end">5.7</text>
+<line class="grid" x1="85" y1="40.0" x2="815" y2="40.0"/>
+<text x="73" y="44.0" text-anchor="end">7.1</text>
+<line class="axis" x1="85" y1="40" x2="85" y2="435"/>
+<line class="axis" x1="85" y1="435" x2="815" y2="435"/>
+<line class="grid" x1="85.0" y1="435" x2="85.0" y2="440"/>
+<text x="85.0" y="457" text-anchor="middle">2</text>
+<line class="grid" x1="137.1" y1="435" x2="137.1" y2="440"/>
+<text x="137.1" y="457" text-anchor="middle">3</text>
+<line class="grid" x1="189.3" y1="435" x2="189.3" y2="440"/>
+<text x="189.3" y="457" text-anchor="middle">4</text>
+<line class="grid" x1="241.4" y1="435" x2="241.4" y2="440"/>
+<text x="241.4" y="457" text-anchor="middle">5</text>
+<line class="grid" x1="293.6" y1="435" x2="293.6" y2="440"/>
+<text x="293.6" y="457" text-anchor="middle">6</text>
+<line class="grid" x1="345.7" y1="435" x2="345.7" y2="440"/>
+<text x="345.7" y="457" text-anchor="middle">7</text>
+<line class="grid" x1="397.9" y1="435" x2="397.9" y2="440"/>
+<text x="397.9" y="457" text-anchor="middle">8</text>
+<line class="grid" x1="815.0" y1="435" x2="815.0" y2="440"/>
+<text x="815.0" y="457" text-anchor="middle">16</text>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="2.5" points="85.0,323.9 137.1,345.6 189.3,301.7 241.4,300.2 293.6,261.2 345.7,256.4 397.9,222.1 815.0,56.6"/>
+<circle cx="85.0" cy="323.9" r="4" fill="#1d4ed8" class="point"/>
+<circle cx="137.1" cy="345.6" r="4" fill="#1d4ed8" class="point"/>
+<circle cx="189.3" cy="301.7" r="4" fill="#1d4ed8" class="point"/>
+<circle cx="241.4" cy="300.2" r="4" fill="#1d4ed8" class="point"/>
+<circle cx="293.6" cy="261.2" r="4" fill="#1d4ed8" class="point"/>
+<circle cx="345.7" cy="256.4" r="4" fill="#1d4ed8" class="point"/>
+<circle cx="397.9" cy="222.1" r="4" fill="#1d4ed8" class="point"/>
+<circle cx="815.0" cy="56.6" r="4" fill="#1d4ed8" class="point"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.5" points="85.0,326.2 137.1,273.7 189.3,225.7 241.4,188.6 293.6,140.9 345.7,97.9 397.9,47.0 815.0,40.0"/>
+<circle cx="85.0" cy="326.2" r="4" fill="#059669" class="point"/>
+<circle cx="137.1" cy="273.7" r="4" fill="#059669" class="point"/>
+<circle cx="189.3" cy="225.7" r="4" fill="#059669" class="point"/>
+<circle cx="241.4" cy="188.6" r="4" fill="#059669" class="point"/>
+<circle cx="293.6" cy="140.9" r="4" fill="#059669" class="point"/>
+<circle cx="345.7" cy="97.9" r="4" fill="#059669" class="point"/>
+<circle cx="397.9" cy="47.0" r="4" fill="#059669" class="point"/>
+<circle cx="815.0" cy="40.0" r="4" fill="#059669" class="point"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.5" points="85.0,342.8 137.1,322.8 189.3,293.4 241.4,278.2 293.6,256.5 345.7,238.2 397.9,221.5 815.0,101.7"/>
+<circle cx="85.0" cy="342.8" r="4" fill="#d97706" class="point"/>
+<circle cx="137.1" cy="322.8" r="4" fill="#d97706" class="point"/>
+<circle cx="189.3" cy="293.4" r="4" fill="#d97706" class="point"/>
+<circle cx="241.4" cy="278.2" r="4" fill="#d97706" class="point"/>
+<circle cx="293.6" cy="256.5" r="4" fill="#d97706" class="point"/>
+<circle cx="345.7" cy="238.2" r="4" fill="#d97706" class="point"/>
+<circle cx="397.9" cy="221.5" r="4" fill="#d97706" class="point"/>
+<circle cx="815.0" cy="101.7" r="4" fill="#d97706" class="point"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.5" points="85.0,326.1 137.1,284.5 189.3,222.1 241.4,176.1 293.6,146.4 345.7,109.9 397.9,61.9 815.0,53.1"/>
+<circle cx="85.0" cy="326.1" r="4" fill="#dc2626" class="point"/>
+<circle cx="137.1" cy="284.5" r="4" fill="#dc2626" class="point"/>
+<circle cx="189.3" cy="222.1" r="4" fill="#dc2626" class="point"/>
+<circle cx="241.4" cy="176.1" r="4" fill="#dc2626" class="point"/>
+<circle cx="293.6" cy="146.4" r="4" fill="#dc2626" class="point"/>
+<circle cx="345.7" cy="109.9" r="4" fill="#dc2626" class="point"/>
+<circle cx="397.9" cy="61.9" r="4" fill="#dc2626" class="point"/>
+<circle cx="815.0" cy="53.1" r="4" fill="#dc2626" class="point"/>
+<text x="450.0" y="500" text-anchor="middle">Number of threads</text>
+<text x="20" y="237.5" text-anchor="middle" transform="rotate(-90 20 237.5)">Speedup</text>
+<line x1="670" y1="40" x2="692" y2="40" stroke="#1d4ed8" stroke-width="3"/>
+<text x="698" y="44">view 1, contiguous</text>
+<line x1="670" y1="58" x2="692" y2="58" stroke="#059669" stroke-width="3"/>
+<text x="698" y="62">view 1, cyclic</text>
+<line x1="670" y1="76" x2="692" y2="76" stroke="#d97706" stroke-width="3"/>
+<text x="698" y="80">view 2, contiguous</text>
+<line x1="670" y1="94" x2="692" y2="94" stroke="#dc2626" stroke-width="3"/>
+<text x="698" y="98">view 2, cyclic</text>
+</svg>

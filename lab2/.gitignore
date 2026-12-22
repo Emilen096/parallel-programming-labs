@@ -1,0 +1,5 @@
+matrix_multiply_omp.exe
+obj/
+data/matrix_*.txt
+data/result_*.txt
+data/result_*.txt.info.txt
